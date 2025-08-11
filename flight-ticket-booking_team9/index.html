@@ -208,4 +208,52 @@ h2 {
         .logout-btn:hover {
             background-color: darkred;
         }
-    </style>
+    </style></head>
+<body>
+    <header>
+        <h1>Flight Ticket Booking</h1>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">My Bookings</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Choose an Airline</h2>
+        <div class="branch-list">
+            <div class="branch"><h3>IndiGo</h3><p>Fast & Affordable</p></div>
+            <div class="branch"><h3>Air India</h3><p>Comfort & Class</p></div>
+            <div class="branch"><h3>SpiceJet</h3><p>Budget Friendly</p></div>
+            <div class="branch"><h3>Vistara</h3><p>Premium Service</p></div>
+            <div class="branch"><h3>GoAir</h3><p>Reliable & Safe</p></div>
+        </div>
+
+        <form action="confirmation.html" method="POST">
+            <label for="from">From:</label>
+            <input type="text" id="from" name="from" placeholder="Departure city" required>
+
+            <label for="to">To:</label>
+            <input type="text" id="to" name="to" placeholder="Destination city" required>
+
+            <label for="date">Travel Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="passengers">Passengers:</label>
+            <select id="passengers" name="passengers" required>
+                <option value="">Select</option>
+                <option>1 Passenger</option>
+                <option>2 Passengers</option>
+                <option>3 Passengers</option>
+                <option>4 Passengers</option>
+            </select>
+
+            <button type="submit" class="book-btn">Book Now</button>
+        </form>
+
+        <form action="logout.html">
+            <button type="submit" class="logout-btn">Logout</button>
+        </form>
+    </div>
+</body>
+</html>
